@@ -1,39 +1,46 @@
-# Your Networking Adventure: Learning Roadmap
+# Sujal's Networking Roadmap
 
-Welcome, Network Explorer! This repository is designed like a course: learn a concept, draw it, test it, then explain it in your own words.
+This is the path I'm following as I build a foundation in networking alongside Linux, AWS and DevOps. The checkpoints are practical: I want to be able to explain or demonstrate each idea, not just mark a chapter as read.
 
 ## The route
-| Stage | Explore | Your checkpoint |
+
+| Stage | Topics to explore | Checkpoint before moving on |
 |---|---|---|
-| 1. Foundations | Network types, topologies, devices, OSI and TCP/IP | Explain what happens when you open a website |
-| 2. Addressing | IPv4, IPv6, subnetting, ARP, ICMP | Calculate a subnet and identify a gateway |
-| 3. Core services | DNS, DHCP, ports, TCP/UDP, HTTP(S) | Trace a DNS lookup and a TCP connection |
-| 4. Infrastructure | Ethernet, VLANs, routing, Wi-Fi, NAT | Draw a small office network |
-| 5. Operations | Security, firewalls, VPNs, monitoring, troubleshooting | Diagnose a broken connection methodically |
-| 6. Cloud & automation | Cloud networking, AWS VPC, APIs and automation | Design a simple cloud network |
-| 7. Capstone | Combine everything | Build and document a mini network lab |
+| 1. Foundations | Network types, topologies, devices, OSI and TCP/IP | Explain what happens when a browser requests a website |
+| 2. Addressing | IPv4, IPv6, subnetting, ARP and ICMP | Identify an address, subnet, gateway and neighbour |
+| 3. Core services | DNS, DHCP, ports, TCP/UDP and HTTP(S) | Trace a name lookup and describe a connection |
+| 4. Infrastructure | Ethernet, VLANs, routing, Wi-Fi and NAT | Draw a small office network with a sensible IP plan |
+| 5. Operations | Security, firewalls, VPNs, monitoring and troubleshooting | Diagnose a connectivity issue using evidence |
+| 6. Cloud & automation | Virtual networks, AWS VPC, security groups and automation | Sketch a simple cloud network and explain traffic flow |
+| 7. Capstone | Combine the concepts | Document a mini network design and test plan |
 
-## How to study each chapter
-1. **Understand** — read the concept and note unfamiliar terms.
-2. **Sketch** — draw the packet path or architecture.
-3. **Try** — run the lab on your own machine or a safe simulator.
-4. **Explain** — write a short explanation as if teaching a friend.
-5. **Checkpoint** — answer the review questions without looking.
+## The repeatable chapter routine
 
-## XP and badges (just for fun)
-- +10 XP: finish a chapter and write a 3-line summary.
-- +20 XP: complete a hands-on lab and save the output.
-- +25 XP: draw a clear diagram with labels.
-- +30 XP: solve a troubleshooting mission and explain the evidence.
-- +50 XP: finish a mini-project and publish a clean README.
+- **Understand:** What problem does this concept solve?
+- **Locate:** Which layer, device or service is involved?
+- **Visualise:** Draw what happens to the data.
+- **Verify:** Use a command, configuration example or packet capture.
+- **Reflect:** Record what worked, what failed and what you learned.
 
-Badges to earn: **Packet Rookie**, **Subnet Solver**, **DNS Detective**, **Routing Ranger**, **Packet Analyst**, **Cloud Connector**.
+## XP — a little motivation, not a competition
 
-## Ground rules
-- Run labs only on systems and networks you own or have permission to test.
-- Commands can vary by Linux distribution and network manager. These labs focus on Ubuntu.
-- Replace example IP addresses and interface names with values from your own lab.
-- A command's output is evidence; don't assume every network behaves identically.
+- +10 XP — finish a chapter and write a short summary in your own words.
+- +20 XP — complete a lab and record the command and result.
+- +25 XP — draw a labelled diagram that another learner can follow.
+- +30 XP — solve a troubleshooting mission and explain the evidence.
+- +50 XP — finish a mini-project with a clear README.
 
-## Your progress
-Tick boxes in the chapter READMEs as you complete them. Add your own notes, screenshots, diagrams and lab reports. The aim is not to finish quickly; it is to understand why packets behave the way they do.
+Badges to collect: **Packet Rookie**, **Subnet Solver**, **DNS Detective**, **Routing Ranger**, **Packet Analyst** and **Cloud Connector**.
+
+## My lab rules
+
+- These labs focus on Ubuntu; commands may differ on other distributions.
+- Replace example interface names and IP addresses with values from your own environment.
+- Run scans, captures and tests only on systems you own or are authorised to assess.
+- Never commit passwords, access keys, tokens or unredacted sensitive output.
+
+## Progress notes
+
+Tick the checklists in the chapter READMEs as you complete them. Add your own lab observations and diagrams. A useful record is not just *“command succeeded”*; it explains what the result tells you and what you would investigate next.
+
+**The goal:** become comfortable following a packet from the application to the network and back again.

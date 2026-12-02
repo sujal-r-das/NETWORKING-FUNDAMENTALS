@@ -1,53 +1,70 @@
-# Networking Fundamentals | From Packets to Cloud
+# Networking Fundamentals — Sujal Das's Learning Lab
 
-> 🌐 **Learn it. Draw it. Test it. Troubleshoot it.**  
-> A hands-on networking knowledge base built from beginner foundations to cloud networking and automation.
+> **Sujal Das | Networking • Linux • Cloud • DevOps**  
+> *Follow the packet. Understand the path. Fix the problem.*
 
-Welcome! This repository is organised as a learning journey rather than a collection of random notes. Each module combines concepts, diagrams, command references, practical labs and challenge tasks. The goal is to understand how data moves—not just memorise definitions.
+Welcome! I'm **Sujal Das**, a B.Tech graduate from **KDK College of Engineering**. I'm building my skills in Linux, networking, AWS and DevOps, and this repository is where I turn what I learn into something practical and reusable.
 
-## 🧭 Explore the course
-| Section | What you'll learn |
+I started putting these notes together during my learning and training journey at **Fortune Cloud Technologies**, with guidance from **Gaurav Halnawar**. Rather than keeping disconnected class notes, I wanted one place where I could connect the concepts: what a network does, how a packet moves, where a problem can happen, and how the same ideas show up in cloud infrastructure.
+
+This is a **personal learning project**, not a claim that I've mastered every topic. I'll keep improving it as I practise, test commands, draw diagrams and learn from mistakes.
+
+## A small rule I use: follow one packet
+
+When I study a topic, I try to answer four questions:
+
+1. **What problem does it solve?**
+2. **Where does it fit** in the network or OSI/TCP-IP model?
+3. **What happens to the packet** as it moves through the system?
+4. **How can I check it** using a command, packet capture or a small lab?
+
+If I can explain those four things in my own words, I understand the topic better than if I only memorise a definition.
+
+## Explore the repository
+
+| Section | What I'm learning here |
 |---|---|
-| [00 — Start Here](00-START-HERE/README.md) | Roadmap, study method and progress system |
+| [00 — Start Here](00-START-HERE/README.md) | My roadmap, study routine and progress checkpoints |
 | [01 — Foundations](01-FOUNDATIONS/README.md) | Network basics, devices, topologies, OSI and TCP/IP |
 | [02 — Addressing & Core Services](02-ADDRESSING-AND-CORE-SERVICES/README.md) | IPv4/IPv6, subnetting, ARP, ICMP, DNS, DHCP, ports and protocols |
 | [03 — Network Infrastructure](03-NETWORK-INFRASTRUCTURE/README.md) | Routing, switching, VLANs, NAT, Wi-Fi and architecture |
-| [04 — Security & Operations](04-SECURITY-AND-OPERATIONS/README.md) | Security, VPNs, troubleshooting, monitoring and observability |
-| [05 — Hands-on Labs](05-HANDS-ON-LABS/README.md) | Ubuntu labs, packet capture, subnetting and troubleshooting missions |
-| [05 — Cloud & Automation](05-CLOUD-AND-AUTOMATION/README.md) | Cloud networks, AWS VPC and network automation |
+| [04 — Security & Operations](04-SECURITY-AND-OPERATIONS/README.md) | Firewalls, VPNs, troubleshooting, monitoring and observability |
+| [05 — Cloud & Automation](05-CLOUD-AND-AUTOMATION/README.md) | Cloud networks, AWS VPC and automation concepts |
+| [05 — Hands-on Labs](05-HANDS-ON-LABS/README.md) | Ubuntu commands, packet capture, subnetting and troubleshooting missions |
 | [06 — Reference](06-REFERENCE/README.md) | Glossary, cheat sheets, challenges and interview practice |
 
-## 🗺️ Learning path
-```mermaid
-flowchart LR
- A[Foundations] --> B[Addressing & Services]
- B --> C[Infrastructure]
- C --> D[Security & Operations]
- D --> E[Cloud & Automation]
- E --> F[Capstone Project]
-```
+## My learning setup and focus
 
-## 🎮 Make learning fun
-Earn XP, complete the challenge board and collect learning badges. Start with the [roadmap](00-START-HERE/LEARNING-ROADMAP.md) and [challenge board](06-REFERENCE/NETWORKING-CHALLENGES.md).
+- **Linux:** Ubuntu — especially networking commands and understanding what their output tells me.
+- **Scripting:** Shell/Bash — useful for repeating checks and automating small tasks.
+- **Tools & workflow:** Git and GitHub for version control and documenting progress.
+- **Cloud direction:** AWS and cloud networking, including VPC concepts.
+- **Long-term direction:** Build a stronger foundation for Cloud and DevOps work.
 
-## 🧪 Practical-first approach
-Most labs use Ubuntu tools such as `ip`, `ping`, `ss`, `dig`, `curl`, `tracepath` and `tcpdump`, plus Wireshark where appropriate. Save your own lab reports, diagrams and redacted screenshots as evidence of learning.
+## A few things worth exploring first
 
-## 🧱 Repository highlights
-- Detailed, topic-based Markdown chapters.
-- Mermaid diagrams for packet flow and network architecture.
-- Complete **OSI Model** study section with layer notes, diagrams, real-world examples and quiz.
-- IPv4/IPv6, subnetting, VLANs, routing, DNS, DHCP, security and Wi-Fi.
-- Cloud networking with an AWS VPC focus.
-- Ubuntu practical labs, troubleshooting missions and interview questions.
+- [The complete OSI Model notes](01-FOUNDATIONS/03-Networking-Models/OSI-Model/README.md) — seven layers, diagrams, examples, troubleshooting and a quiz.
+- [Ubuntu practical labs](05-HANDS-ON-LABS/01-Practical-Labs/README.md) — practise with `ip`, `ping`, `ss`, `dig`, `curl`, `tracepath` and `tcpdump`.
+- [Learning roadmap](00-START-HERE/LEARNING-ROADMAP.md) — a route from fundamentals to a small network design.
+- [Networking challenge board](06-REFERENCE/NETWORKING-CHALLENGES.md) — small missions to test what I've understood.
 
-## 📌 Suggested capstone
-Design a small training-centre network with separate staff, learner, guest and server segments. Document the topology, VLANs, CIDR plan, routing, DNS/DHCP, firewall policy, monitoring and troubleshooting steps. Then create a cloud equivalent using an AWS VPC design diagram.
+## The project I want to build towards
 
-## ⚠️ Lab and security note
-Only scan, capture or test systems and networks you own or have explicit permission to assess. Redact public IPs, credentials, tokens, MAC addresses and personal information before publishing outputs.
+My capstone idea is to design a small training-centre network with separate staff, learner, guest and server segments. I'll plan its topology, VLANs, IP ranges, routing, DNS/DHCP, firewall rules and monitoring, then sketch how a similar design could look in an AWS VPC.
 
-## 🤝 Contributions
-Found an error or want to add a lab? See [CONTRIBUTING.md](CONTRIBUTING.md). Keep explanations clear, cite sources where appropriate, include tested commands and state the environment used.
+## Notes from the lab
 
-**Learning principle:** Don't just ask “what is this protocol?” Ask “what problem does it solve, where does it operate, what does a packet look like, and how can I verify it?”
+This repository should grow with real practice. When I complete a lab, I want to add the command I ran, a short explanation of the output, what surprised me, and what I would check next. Screenshots and diagrams should support the explanation—not replace it.
+
+> **Current mindset:** Learn the concept → draw the path → test it on Ubuntu → explain the result → document the lesson.
+
+## Safety first
+
+I only scan, capture or test systems and networks that I own or have explicit permission to assess. Before publishing lab output, I remove credentials, tokens, public IPs where sensitive, MAC addresses and personal information.
+
+## Connect and feedback
+
+If you're also learning networking, Linux, cloud or DevOps, feel free to explore the notes and share corrections or suggestions. Clear feedback and better explanations are always welcome.
+
+**Maintained by Sujal Das**  
+*Built while learning. Improved through practice.*
