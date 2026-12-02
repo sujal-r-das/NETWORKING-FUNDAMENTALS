@@ -1,4 +1,4 @@
-# Day 03 – OSI Model
+# OSI Model
 
 A beginner-friendly networking study project covering the **Open Systems Interconnection (OSI) model**, its seven layers, common protocols, practical examples, and basic troubleshooting.
 
@@ -73,4 +73,4 @@ A common mnemonic from Layer 7 down to Layer 1 is:
 
 ## Learning note
 
-This repository is part of my networking fundamentals learning series. The aim is to build a clear understanding of networking concepts through concise notes, diagrams and practical examples.
+This folder is part of my Networking Fundamentals repository. It contains concise notes, diagrams, practical examples and a quiz to support learning of the OSI model.
